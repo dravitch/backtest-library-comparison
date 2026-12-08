@@ -1,3 +1,7 @@
+# ⚠️ Avertissement
+
+Cette analyse compare des implémentations logicielles. Elle ne valide pas la stratégie NoName comme stratégie de trading et ne constitue pas un conseil financier. Voir `../DISCLAIMER.md`.
+
 # NONAME Strategy - Comparative Analysis Report
 ## Original vs MIF-Compliant Version
 

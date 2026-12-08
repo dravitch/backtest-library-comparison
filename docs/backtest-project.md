@@ -1,3 +1,7 @@
+# ⚠️ Avertissement
+
+Ce document est une revue de bibliothèques de backtesting. La stratégie NoName sert de témoin de comparaison, pas de stratégie à suivre. Les résultats sont des simulations historiques, non des performances réelles ni des conseils financiers. Voir `../DISCLAIMER.md`.
+
 # 📊 État du Projet - Validation des Bibliothèques de Backtesting Python
 
 **Date** : 23 octobre 2025  
