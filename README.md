@@ -91,5 +91,4 @@ use different sources; read the report for the exact series and limitations.
 
 ## Licence
 
-No licence file has been added yet. The publication terms must be chosen by the
-repository owner before making the repository public.
+MIT License. See [`LICENSE`](LICENSE).
