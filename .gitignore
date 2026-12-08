@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv_*/
+pip-wheel-metadata/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Dépendances et environnements locaux
+.pip_packages/
+node_modules/
+
+# Données et caches de travail
+data/
+_work/
+*.log
+*.tmp
+
+# Systèmes
+.DS_Store

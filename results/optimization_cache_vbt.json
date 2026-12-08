@@ -1,0 +1,26 @@
+{
+  "353802e5c347d278486dadd527f37feb": {
+    "params": {
+      "rsi_length": 21,
+      "rsi_oversold": 30,
+      "fast_ma": 15,
+      "slow_ma": 50,
+      "adx_threshold": 25
+    },
+    "sharpe": 1.4524073029185964,
+    "return": 54.67318171405967,
+    "trades": 2
+  },
+  "b24e18d6377ef836b4abac5c0b4a0f66": {
+    "params": {
+      "rsi_length": 7,
+      "rsi_oversold": 15,
+      "fast_ma": 10,
+      "slow_ma": 50,
+      "adx_threshold": 25
+    },
+    "sharpe": 1.0721627741797648,
+    "return": 483.53880996361084,
+    "trades": 9
+  }
+}

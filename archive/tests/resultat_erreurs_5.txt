@@ -1,0 +1,31 @@
+Bon, pour 1 et 2 on a deja le meme resultat :  ❌ Aucun résultat valide
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs BACKTRADER
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 2
+📥 Téléchargement EURUSD=X (2020-10-23 → 2025-10-22)...
+✓ 1300 barres chargées
+
+🔍 Optimisation avec Backtrader...
+   Espace: 1200 combinaisons
+   Progress: 120/1200 (10%)
+   Progress: 240/1200 (20%)
+   Progress: 360/1200 (30%)
+   Progress: 480/1200 (40%)
+   Progress: 600/1200 (50%)
+   Progress: 720/1200 (60%)
+   Progress: 840/1200 (70%)
+   Progress: 960/1200 (80%)
+   Progress: 1080/1200 (90%)
+❌ Aucun résultat valide
+
+✅ Terminé !

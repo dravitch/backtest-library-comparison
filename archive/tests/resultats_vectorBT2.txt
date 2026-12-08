@@ -1,0 +1,91 @@
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs VECTORBT
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 3
+📥 Téléchargement BTC-USD (2020-10-22 → 2025-10-21)...
+✓ 1825 barres chargées
+📦 Cache trouvé - Chargement des paramètres optimaux
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 451.53%
+   ✓ Trades: 8
+   ✓ Sharpe: 0.819
+
+2️⃣  VectorBT...
+   ✓ Rendement: 451.53%
+   ✓ Trades: 8
+   ✓ Sharpe: 0.986
+Traceback (most recent call last):
+  File "/content/noname_vectorbt.py", line 534, in <module>
+    comparison = compare_methods(df, params)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/noname_vectorbt.py", line 380, in compare_methods
+    df_test = calculate_indicators(df, **params)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: calculate_indicators() got an unexpected keyword argument 'rsi_oversold'
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs VECTORBT
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 5
+📥 Téléchargement BTC-USD (2023-11-28 → 2025-10-21)...
+✓ 16631 barres chargées
+
+🔍 Optimisation avec VectorBT (vectorisé)...
+   Espace: 1200 combinaisons
+
+🏆 Meilleur Sharpe: 1.621
+   Rendement: 250.95%
+   Trades: 28
+
+   Paramètres:
+   • rsi_length: 7
+   • rsi_oversold: 30
+   • fast_ma: 30
+   • slow_ma: 150
+   • adx_threshold: 25
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 195.43%
+   ✓ Trades: 27
+   ✓ Sharpe: 0.243
+
+2️⃣  VectorBT...
+   ✓ Rendement: 250.95%
+   ✓ Trades: 28
+   ✓ Sharpe: 1.621
+Traceback (most recent call last):
+  File "/content/noname_vectorbt.py", line 534, in <module>
+    comparison = compare_methods(df, params)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/content/noname_vectorbt.py", line 380, in compare_methods
+    df_test = calculate_indicators(df, **params)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: calculate_indicators() got an unexpected keyword argument 'rsi_oversold'
+

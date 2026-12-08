@@ -1,0 +1,375 @@
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs VECTORBT
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 1
+📥 Téléchargement SPY (2020-10-23 → 2025-10-22)...
+✓ 1254 barres chargées
+
+🔍 Optimisation avec VectorBT (vectorisé)...
+   Espace: 1200 combinaisons
+   Progress: 120/1200 (10%)
+   Progress: 240/1200 (20%)
+   Progress: 360/1200 (30%)
+   Progress: 480/1200 (40%)
+   Progress: 600/1200 (50%)
+   Progress: 720/1200 (60%)
+   Progress: 840/1200 (70%)
+   Progress: 960/1200 (80%)
+   Progress: 1080/1200 (90%)
+
+🏆 Meilleur Sharpe: 1.409
+   Rendement: 106.02%
+   Trades: 4
+
+   Paramètres:
+   • rsi_length: 14
+   • rsi_oversold: 30
+   • fast_ma: 30
+   • slow_ma: 100
+   • adx_threshold: 30
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 105.97%
+   ✓ Trades: 3
+   ✓ Sharpe: 1.171
+
+2️⃣  VectorBT...
+   ✓ Rendement: 106.02%
+   ✓ Trades: 4
+   ✓ Sharpe: 1.409
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 17
+   • Total signaux de sortie: 3
+   • Signaux conflictuels (entry & exit même jour): 0
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 0.04%
+📊 Écart trades: 1
+📊 Écart Sharpe: 0.238
+
+✅ COHÉRENT (écart rendement < 40%)
+   ⚠️  Seulement 3 trades - validation limitée
+
+✓ Graphiques: noname_vbt_SPY.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs VECTORBT
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 1
+📥 Téléchargement SPY (2020-10-23 → 2025-10-22)...
+✓ 1254 barres chargées
+
+🔍 Optimisation avec VectorBT (vectorisé)...
+   Espace: 1200 combinaisons
+   Progress: 120/1200 (10%)
+   Progress: 240/1200 (20%)
+   Progress: 360/1200 (30%)
+   Progress: 480/1200 (40%)
+   Progress: 600/1200 (50%)
+   Progress: 720/1200 (60%)
+   Progress: 840/1200 (70%)
+   Progress: 960/1200 (80%)
+   Progress: 1080/1200 (90%)
+
+🏆 Meilleur Sharpe: 1.409
+   Rendement: 106.02%
+   Trades: 4
+
+   Paramètres:
+   • rsi_length: 14
+   • rsi_oversold: 30
+   • fast_ma: 30
+   • slow_ma: 100
+   • adx_threshold: 30
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 105.97%
+   ✓ Trades: 3
+   ✓ Sharpe: 1.171
+
+2️⃣  VectorBT...
+   ✓ Rendement: 106.02%
+   ✓ Trades: 4
+   ✓ Sharpe: 1.409
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 17
+   • Total signaux de sortie: 3
+   • Signaux conflictuels (entry & exit même jour): 0
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 0.04%
+📊 Écart trades: 1
+📊 Écart Sharpe: 0.238
+
+✅ COHÉRENT (écart rendement < 40%)
+   ⚠️  Seulement 3 trades - validation limitée
+
+✓ Graphiques: noname_vbt_SPY.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs VECTORBT
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 2
+📥 Téléchargement EURUSD=X (2020-10-23 → 2025-10-22)...
+✓ 1300 barres chargées
+
+🔍 Optimisation avec VectorBT (vectorisé)...
+   Espace: 1200 combinaisons
+   Progress: 120/1200 (10%)
+   Progress: 240/1200 (20%)
+   Progress: 360/1200 (30%)
+   Progress: 480/1200 (40%)
+   Progress: 600/1200 (50%)
+   Progress: 720/1200 (60%)
+   Progress: 840/1200 (70%)
+   Progress: 960/1200 (80%)
+   Progress: 1080/1200 (90%)
+
+🏆 Meilleur Sharpe: 0.609
+   Rendement: 10.98%
+   Trades: 2
+
+   Paramètres:
+   • rsi_length: 14
+   • rsi_oversold: 15
+   • fast_ma: 30
+   • slow_ma: 150
+   • adx_threshold: 20
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 10.96%
+   ✓ Trades: 1
+   ✓ Sharpe: 0.506
+
+2️⃣  VectorBT...
+   ✓ Rendement: 10.98%
+   ✓ Trades: 2
+   ✓ Sharpe: 0.609
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 2
+   • Total signaux de sortie: 1
+   • Signaux conflictuels (entry & exit même jour): 0
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 0.02%
+📊 Écart trades: 1
+📊 Écart Sharpe: 0.104
+
+✅ COHÉRENT (écart rendement < 40%)
+   ⚠️  Seulement 1 trades - validation limitée
+
+✓ Graphiques: noname_vbt_EURUSD_X.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+
+
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs VECTORBT
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 4
+📥 Téléchargement SPY (2023-11-29 → 2025-10-22)...
+✓ 3309 barres chargées
+
+🔍 Optimisation avec VectorBT (vectorisé)...
+   Espace: 1200 combinaisons
+   Progress: 120/1200 (10%)
+   Progress: 240/1200 (20%)
+   Progress: 360/1200 (30%)
+   Progress: 480/1200 (40%)
+   Progress: 600/1200 (50%)
+   Progress: 720/1200 (60%)
+   Progress: 840/1200 (70%)
+   Progress: 960/1200 (80%)
+   Progress: 1080/1200 (90%)
+
+🏆 Meilleur Sharpe: 1.012
+   Rendement: 53.73%
+   Trades: 4
+
+   Paramètres:
+   • rsi_length: 21
+   • rsi_oversold: 15
+   • fast_ma: 15
+   • slow_ma: 100
+   • adx_threshold: 20
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 53.70%
+   ✓ Trades: 3
+   ✓ Sharpe: 0.841
+
+2️⃣  VectorBT...
+   ✓ Rendement: 53.73%
+   ✓ Trades: 4
+   ✓ Sharpe: 1.012
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 16
+   • Total signaux de sortie: 4
+   • Signaux conflictuels (entry & exit même jour): 0
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 0.03%
+📊 Écart trades: 1
+📊 Écart Sharpe: 0.171
+
+✅ COHÉRENT (écart rendement < 40%)
+   ⚠️  Seulement 3 trades - validation limitée
+
+✓ Graphiques: noname_vbt_SPY.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs VECTORBT
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 5
+📥 Téléchargement BTC-USD (2023-11-29 → 2025-10-22)...
+✓ 16627 barres chargées
+
+🔍 Optimisation avec VectorBT (vectorisé)...
+   Espace: 1600 combinaisons
+   Progress: 160/1600 (10%)
+   Progress: 320/1600 (20%)
+   Progress: 480/1600 (30%)
+   Progress: 640/1600 (40%)
+   Progress: 800/1600 (50%)
+   Progress: 960/1600 (60%)
+   Progress: 1120/1600 (70%)
+   Progress: 1280/1600 (80%)
+   Progress: 1440/1600 (90%)
+
+🏆 Meilleur Sharpe: 1.659
+   Rendement: 234.98%
+   Trades: 47
+
+   Paramètres:
+   • rsi_length: 14
+   • rsi_oversold: 25
+   • fast_ma: 10
+   • slow_ma: 75
+   • adx_threshold: 20
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 234.92%
+   ✓ Trades: 46
+   ✓ Sharpe: 0.281
+
+2️⃣  VectorBT...
+   ✓ Rendement: 234.98%
+   ✓ Trades: 47
+   ✓ Sharpe: 1.659
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 352
+   • Total signaux de sortie: 74
+   • Signaux conflictuels (entry & exit même jour): 1
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 0.07%
+📊 Écart trades: 1
+📊 Écart Sharpe: 1.378
+
+✅ COHÉRENT (écart rendement < 10%)
+
+✓ Graphiques: noname_vbt_BTC_USD.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+

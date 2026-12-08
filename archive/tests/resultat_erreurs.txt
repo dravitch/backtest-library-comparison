@@ -1,0 +1,1069 @@
+1.1
+
+
+Votre choix (1-3): 1
+Téléchargement des données SPY de 2020-10-20 à 2025-10-19...
+
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+
+✓ 1255 barres chargées (2020-10-20 à 2025-10-17)
+
+Période: 2020-10-20 à 2025-10-17
+Prix min: $304.42 | Prix max: $673.11
+
+======================================================================
+EXÉCUTION DES BACKTESTS
+======================================================================
+
+📌 Utilisation des paramètres par défaut
+
+1. Backtesting Manuel avec TA-Lib...
+   ✓ Rendement: 33.12%
+   ✓ Drawdown Max: -18.76%
+   ✓ Trades: 3 (Win: 1, Loss: 2)
+   ✓ Sharpe Ratio: 0.395
+
+2. Backtesting avec Library backtesting.py...
+   💡 Trading fractionnel activé (prix: $304.42 - $673.11)
+
+/usr/local/lib/python3.12/dist-packages/backtesting/lib.py:548: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  result = super().run(**kwargs)
+
+   ✓ Rendement: 33.69%
+   ✓ Drawdown Max: -18.76%
+   ✓ Trades: 2 (Win: 0, Loss: 2)
+   ✓ Sharpe Ratio: 0.513
+
+======================================================================
+TABLEAU COMPARATIF
+======================================================================
+
+              Metric Manuel (TA-Lib) Backtesting.py Écart (%)
+     Capital Initial        $1000.00       $1000.00     0.00%
+       Capital Final        $1331.21       $1336.87     0.42%
+ Rendement Total (%)          33.12%         33.69%     1.71%
+    Drawdown Max (%)         -18.76%        -18.76%     0.00%
+    Nombre de Trades               3              2   -33.33%
+     Trades Gagnants               1              0  -100.00%
+     Trades Perdants               2              2     0.00%
+Taux de Réussite (%)          33.33%          0.00%  -100.00%
+
+======================================================================
+ANALYSE DES ÉCARTS ET CONCLUSIONS
+======================================================================
+
+📊 Écart de rendement: 0.57 points de pourcentage
+📊 Écart de trades: 1 trades
+📊 Écart capital final: $5.66
+📊 Écart Sharpe Ratio: 0.118
+
+✅ CONCLUSION: Les méthodes sont TRÈS COHÉRENTES
+   - Les deux implémentations produisent des résultats similaires
+   - Vous pouvez utiliser l'une ou l'autre avec confiance
+
+🔍 Raisons possibles des écarts:
+   • Timing exact de l'exécution des ordres (même barre vs barre suivante)
+   • Gestion des frais de commission (appliqués différemment)
+   • Arrondis dans les calculs (précision float)
+   • Gestion des positions partielles vs complètes
+   • Initialisation des indicateurs (premières barres)
+
+
+
+#############################################################################
+
+Votre choix (1-3): 2
+Téléchargement des données SPY de 2020-10-20 à 2025-10-19...
+✓ 1255 barres chargées (2020-10-20 à 2025-10-17)
+
+Période: 2020-10-20 à 2025-10-17
+Prix min: $304.42 | Prix max: $673.11
+
+======================================================================
+📦 OPTIMISATION EN CACHE TROUVÉE
+======================================================================
+Date de l'optimisation: 2025-10-19 20:43:54
+
+Paramètres optimaux:
+  • rsi_length: 14
+  • rsi_oversold: 30
+  • fast_ma: 30
+  • slow_ma: 100
+  • adx_trend_strength: 30
+
+Sharpe Ratio: 1.003
+Rendement: 103.86%
+Trades: 4
+
+❌ Erreur: 'all_results'
+
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+Traceback (most recent call last):
+  File "/tmp/ipython-input-2499384289.py", line 1079, in <cell line: 0>
+    optimization['all_results'].to_csv(f'optimization_results_{symbol.replace("=", "_").replace("-", "_")}.csv', index=False)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'all_results'
+
+#############################################################################
+
+Votre choix (1-3): 3
+
+======================================================================
+OPTIMISATION ET COMPARAISON DES 3 ACTIFS
+======================================================================
+
+======================================================================
+ACTIF: S&P 500 ETF (SPY)
+======================================================================
+Téléchargement des données SPY de 2020-10-20 à 2025-10-19...
+✓ 1255 barres chargées (2020-10-20 à 2025-10-17)
+
+======================================================================
+📦 OPTIMISATION EN CACHE TROUVÉE
+======================================================================
+Date de l'optimisation: 2025-10-19 20:43:54
+
+Paramètres optimaux:
+  • rsi_length: 14
+  • rsi_oversold: 30
+  • fast_ma: 30
+  • slow_ma: 100
+  • adx_trend_strength: 30
+
+Sharpe Ratio: 1.003
+Rendement: 103.86%
+Trades: 4
+
+======================================================================
+COMPARAISON DES MÉTHODES - S&P 500 ETF
+======================================================================
+
+1. Backtesting Manuel avec TA-Lib...
+   ✓ Rendement: 103.86%
+   ✓ Trades: 4
+   ✓ Sharpe: 1.003
+
+2. Backtesting avec Library backtesting.py...
+   💡 Trading fractionnel activé (prix: $304.42 - $673.11)
+
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+
+/usr/local/lib/python3.12/dist-packages/backtesting/lib.py:548: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  result = super().run(**kwargs)
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+
+   ✓ Rendement: 103.39%
+   ✓ Trades: 3
+   ✓ Sharpe: 1.010
+
+   📊 Écart rendement: 0.47%
+   📊 Écart trades: 1
+   📊 Écart Sharpe: 0.007
+   ✅ Méthodes COHÉRENTES pour S&P 500 ETF
+
+======================================================================
+ACTIF: EUR/USD (EURUSD=X)
+======================================================================
+Téléchargement des données EURUSD=X de 2020-10-20 à 2025-10-19...
+✓ 1301 barres chargées (2020-10-20 à 2025-10-17)
+
+======================================================================
+OPTIMISATION DES PARAMÈTRES (Maximiser Sharpe Ratio)
+======================================================================
+
+Espace de recherche:
+  • rsi_length: [7, 14, 21]
+  • rsi_oversold: [15, 20, 25, 30]
+  • fast_ma: [10, 15, 23, 30, 50]
+  • slow_ma: [50, 100, 123, 150, 200]
+  • adx_trend_strength: [15, 20, 25, 30]
+
+📊 Total de combinaisons à tester: 1200
+
+⏳ Optimisation en cours...
+  Progress: 50/1200 combinaisons testées...
+...
+  Progress: 1150/1200 combinaisons testées...
+
+✓ Optimisation terminée: 1152 combinaisons testées
+✓ Combinaisons valides: 1122
+
+======================================================================
+🏆 MEILLEURS PARAMÈTRES TROUVÉS
+======================================================================
+
+Sharpe Ratio: 0.124
+Rendement Total: 13.93%
+Drawdown Max: -9.01%
+Nombre de Trades: 2
+
+Paramètres optimaux:
+  • rsi_length: 14
+  • rsi_oversold: 15
+  • fast_ma: 15
+  • slow_ma: 123
+  • adx_trend_strength: 15
+
+======================================================================
+📊 TOP 5 DES MEILLEURES COMBINAISONS
+======================================================================
+ rsi_length  rsi_oversold  fast_ma  slow_ma  adx_trend_strength  sharpe_ratio  total_return  trades
+         14            15       15      123                  15      0.123755     13.930964       2
+         21            15       15      123                  15      0.123755     13.930964       2
+         14            20       15      123                  15      0.123755     13.930964       2
+         21            20       15      123                  15      0.123755     13.930964       2
+         21            25       15      123                  15      0.123755     13.930964       2
+
+✓ Optimisation sauvegardée dans le cache
+
+======================================================================
+COMPARAISON DES MÉTHODES - EUR/USD
+======================================================================
+
+1. Backtesting Manuel avec TA-Lib...
+   ✓ Rendement: 13.93%
+   ✓ Trades: 2
+   ✓ Sharpe: 0.123
+
+2. Backtesting avec Library backtesting.py...
+
+/tmp/ipython-input-2499384289.py:466: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+
+   ✓ Rendement: 12.59%
+   ✓ Trades: 1
+   ✓ Sharpe: 0.411
+
+   📊 Écart rendement: 1.34%
+   📊 Écart trades: 1
+   📊 Écart Sharpe: 0.288
+   ✅ Méthodes COHÉRENTES pour EUR/USD
+
+======================================================================
+ACTIF: Bitcoin (BTC-USD)
+======================================================================
+Téléchargement des données BTC-USD de 2020-10-20 à 2025-10-19...
+✓ 1825 barres chargées (2020-10-20 à 2025-10-18)
+
+======================================================================
+OPTIMISATION DES PARAMÈTRES (Maximiser Sharpe Ratio)
+======================================================================
+
+Espace de recherche:
+  • rsi_length: [7, 14, 21]
+  • rsi_oversold: [15, 20, 25, 30]
+  • fast_ma: [10, 15, 23, 30, 50]
+  • slow_ma: [50, 100, 123, 150, 200]
+  • adx_trend_strength: [15, 20, 25, 30]
+
+📊 Total de combinaisons à tester: 1200
+
+⏳ Optimisation en cours...
+  Progress: 50/1200 combinaisons testées...
+  Progress: 100/1200 combinaisons testées...
+  ...
+  Progress: 1150/1200 combinaisons testées...
+
+✓ Optimisation terminée: 1152 combinaisons testées
+✓ Combinaisons valides: 1148
+
+======================================================================
+🏆 MEILLEURS PARAMÈTRES TROUVÉS
+======================================================================
+
+Sharpe Ratio: 0.832
+Rendement Total: 483.54%
+Drawdown Max: -28.14%
+Nombre de Trades: 9
+
+Paramètres optimaux:
+  • rsi_length: 7
+  • rsi_oversold: 15
+  • fast_ma: 10
+  • slow_ma: 50
+  • adx_trend_strength: 25
+
+======================================================================
+📊 TOP 5 DES MEILLEURES COMBINAISONS
+======================================================================
+ rsi_length  rsi_oversold  fast_ma  slow_ma  adx_trend_strength  sharpe_ratio  total_return  trades
+          7            15       10       50                  25      0.831745    483.538600       9
+          7            15       15       50                  25      0.780388    416.794238       8
+          7            15       10      100                  30      0.765519    451.532235       8
+          7            15       23      123                  30      0.743570    471.935438       4
+          7            15       15      123                  30      0.738536    459.051879       5
+
+✓ Optimisation sauvegardée dans le cache
+
+======================================================================
+COMPARAISON DES MÉTHODES - Bitcoin
+======================================================================
+
+1. Backtesting Manuel avec TA-Lib...
+   ✓ Rendement: 483.54%
+   ✓ Trades: 9
+   ✓ Sharpe: 0.832
+
+2. Backtesting avec Library backtesting.py...
+   💡 Trading fractionnel activé (prix: $11916.33 - $124752.53)
+
+   ✓ Rendement: 489.84%
+   ✓ Trades: 9
+   ✓ Sharpe: 0.707
+
+   📊 Écart rendement: 6.30%
+   📊 Écart trades: 0
+   📊 Écart Sharpe: 0.124
+   ❌ INCOHÉRENCE détectée pour Bitcoin
+
+======================================================================
+📊 RÉSUMÉ DES PARAMÈTRES OPTIMAUX
+======================================================================
+
+      Actif Sharpe Rendement Drawdown  Trades  RSI_len  RSI_OS  Fast_MA  Slow_MA  ADX
+S&P 500 ETF  1.003   103.86%  -18.76%       4       14      30       30      100   30
+    EUR/USD  0.124    13.93%   -9.01%       2       14      15       15      123   15
+    Bitcoin  0.832   483.54%  -28.14%       9        7      15       10       50   25
+
+======================================================================
+📊 COMPARAISON DES BIBLIOTHÈQUES DE BACKTESTING
+======================================================================
+
+      Actif Manuel_Return Library_Return Écart_Return  Manuel_Trades  Library_Trades  Écart_Trades Cohérent
+S&P 500 ETF       103.86%        103.39%        0.47%              4               3             1        ✅
+    EUR/USD        13.93%         12.59%        1.34%              2               1             1        ✅
+    Bitcoin       483.54%        489.84%        6.30%              9               9             0        ❌
+
+======================================================================
+🎯 CONCLUSIONS
+======================================================================
+
+Actifs cohérents: 2/3
+
+⚠️  INCOHÉRENCES PARTIELLES détectées
+   - Vérifier l'implémentation pour les actifs non cohérents
+
+✓ Résultats sauvegardés:
+  - optimisation_3_actifs.csv
+  - comparaison_backtesting_3_actifs.csv
+
+
+
+#########################################################################################
+
+Votre choix (1-3): 1
+Téléchargement des données EURUSD=X de 2020-10-20 à 2025-10-19...
+✓ 1301 barres chargées (2020-10-20 à 2025-10-17)
+
+Période: 2020-10-20 à 2025-10-17
+Prix min: $0.96 | Prix max: $1.23
+
+======================================================================
+EXÉCUTION DES BACKTESTS
+======================================================================
+
+📌 Utilisation des paramètres par défaut
+
+1. Backtesting Manuel avec TA-Lib...
+   ✓ Rendement: -5.16%
+   ✓ Drawdown Max: -21.66%
+   ✓ Trades: 3 (Win: 1, Loss: 2)
+   ✓ Sharpe Ratio: -0.397
+
+2. Backtesting avec Library backtesting.py...
+
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+
+/tmp/ipython-input-2499384289.py:466: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+
+   ✓ Rendement: -6.45%
+   ✓ Drawdown Max: -21.66%
+   ✓ Trades: 2 (Win: 0, Loss: 2)
+   ✓ Sharpe Ratio: -0.185
+
+======================================================================
+TABLEAU COMPARATIF
+======================================================================
+
+              Metric Manuel (TA-Lib) Backtesting.py Écart (%)
+     Capital Initial        $1000.00       $1000.00     0.00%
+       Capital Final         $948.41        $935.52    -1.36%
+ Rendement Total (%)          -5.16%         -6.45%   -25.00%
+    Drawdown Max (%)         -21.66%        -21.66%     0.01%
+    Nombre de Trades               3              2   -33.33%
+     Trades Gagnants               1              0  -100.00%
+     Trades Perdants               2              2     0.00%
+Taux de Réussite (%)          33.33%          0.00%  -100.00%
+
+======================================================================
+ANALYSE DES ÉCARTS ET CONCLUSIONS
+======================================================================
+
+📊 Écart de rendement: 1.29 points de pourcentage
+📊 Écart de trades: 1 trades
+📊 Écart capital final: $12.90
+📊 Écart Sharpe Ratio: 0.212
+
+✅ CONCLUSION: Les méthodes sont TRÈS COHÉRENTES
+   - Les deux implémentations produisent des résultats similaires
+   - Vous pouvez utiliser l'une ou l'autre avec confiance
+
+🔍 Raisons possibles des écarts:
+   • Timing exact de l'exécution des ordres (même barre vs barre suivante)
+   • Gestion des frais de commission (appliqués différemment)
+   • Arrondis dans les calculs (précision float)
+   • Gestion des positions partielles vs complètes
+   • Initialisation des indicateurs (premières barres)
+
+
+#########################################################################################
+
+
+Votre choix (1-3): 2
+Téléchargement des données EURUSD=X de 2020-10-20 à 2025-10-19...
+✓ 1301 barres chargées (2020-10-20 à 2025-10-17)
+
+Période: 2020-10-20 à 2025-10-17
+Prix min: $0.96 | Prix max: $1.23
+
+======================================================================
+📦 OPTIMISATION EN CACHE TROUVÉE
+======================================================================
+Date de l'optimisation: 2025-10-19 20:51:21
+
+Paramètres optimaux:
+  • rsi_length: 14
+  • rsi_oversold: 15
+  • fast_ma: 15
+  • slow_ma: 123
+  • adx_trend_strength: 15
+
+Sharpe Ratio: 0.124
+Rendement: 13.93%
+Trades: 2
+
+❌ Erreur: 'all_results'
+
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+Traceback (most recent call last):
+  File "/tmp/ipython-input-2499384289.py", line 1079, in <cell line: 0>
+    optimization['all_results'].to_csv(f'optimization_results_{symbol.replace("=", "_").replace("-", "_")}.csv', index=False)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'all_results'
+
+
+##################################################################################################
+Votre choix (1-3): 3
+
+======================================================================
+MODE D'EXÉCUTION
+======================================================================
+1. Backtest rapide (paramètres par défaut)
+   - Compare Manuel vs Backtesting.py avec paramètres standards
+
+2. Backtest optimisé (1 actif)
+   - Optimise les paramètres (ou charge le cache)
+   - Compare Manuel vs Backtesting.py avec paramètres optimaux
+   - Génère les graphiques détaillés
+
+3. Optimisation multi-actifs + Comparaison complète
+   - Optimise SPY, EUR/USD, BTC-USD
+   - Compare les 2 méthodes pour CHAQUE actif
+   - Tableau récapitulatif des écarts
+   - Identifie les incohérences entre bibliothèques
+
+Votre choix (1-3): 1
+Téléchargement des données BTC-USD de 2020-10-20 à 2025-10-19...
+✓ 1825 barres chargées (2020-10-20 à 2025-10-18)
+
+Période: 2020-10-20 à 2025-10-18
+Prix min: $11916.33 | Prix max: $124752.53
+
+======================================================================
+EXÉCUTION DES BACKTESTS
+======================================================================
+
+📌 Utilisation des paramètres par défaut
+
+1. Backtesting Manuel avec TA-Lib...
+   ✓ Rendement: 127.76%
+   ✓ Drawdown Max: -76.63%
+   ✓ Trades: 1 (Win: 1, Loss: 0)
+   ✓ Sharpe Ratio: 0.434
+
+2. Backtesting avec Library backtesting.py...
+   💡 Trading fractionnel activé (prix: $11916.33 - $124752.53)
+
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+
+/usr/local/lib/python3.12/dist-packages/backtesting/lib.py:548: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  result = super().run(**kwargs)
+
+   ✓ Rendement: 127.94%
+   ✓ Drawdown Max: -76.63%
+   ✓ Trades: 0 (Win: 0, Loss: 0)
+   ✓ Sharpe Ratio: 0.293
+
+======================================================================
+TABLEAU COMPARATIF
+======================================================================
+
+              Metric Manuel (TA-Lib) Backtesting.py Écart (%)
+     Capital Initial        $1000.00       $1000.00     0.00%
+       Capital Final        $2277.62       $2279.39     0.08%
+ Rendement Total (%)         127.76%        127.94%     0.14%
+    Drawdown Max (%)         -76.63%        -76.63%     0.00%
+    Nombre de Trades               1              0  -100.00%
+     Trades Gagnants               1              0  -100.00%
+     Trades Perdants               0              0       N/A
+Taux de Réussite (%)         100.00%           nan%      nan%
+
+======================================================================
+ANALYSE DES ÉCARTS ET CONCLUSIONS
+======================================================================
+
+📊 Écart de rendement: 0.18 points de pourcentage
+📊 Écart de trades: 1 trades
+📊 Écart capital final: $1.77
+📊 Écart Sharpe Ratio: 0.141
+
+✅ CONCLUSION: Les méthodes sont TRÈS COHÉRENTES
+   - Les deux implémentations produisent des résultats similaires
+   - Vous pouvez utiliser l'une ou l'autre avec confiance
+
+🔍 Raisons possibles des écarts:
+   • Timing exact de l'exécution des ordres (même barre vs barre suivante)
+   • Gestion des frais de commission (appliqués différemment)
+   • Arrondis dans les calculs (précision float)
+   • Gestion des positions partielles vs complètes
+   • Initialisation des indicateurs (premières barres)
+
+======================================================================
+DÉTAIL DES TRADES (Méthode Manuelle)
+======================================================================
+
+Trade #1:
+  Entrée: 2021-08-15 00:00:00 @ $47047.00
+  Sortie: 2025-10-18 00:00:00 @ $107198.27
+  P&L: $1277.62 (127.76%)
+
+######################################################################################
+
+Votre choix (1-3): 3
+
+======================================================================
+MODE D'EXÉCUTION
+======================================================================
+1. Backtest rapide (paramètres par défaut)
+   - Compare Manuel vs Backtesting.py avec paramètres standards
+
+2. Backtest optimisé (1 actif)
+   - Optimise les paramètres (ou charge le cache)
+   - Compare Manuel vs Backtesting.py avec paramètres optimaux
+   - Génère les graphiques détaillés
+
+3. Optimisation multi-actifs + Comparaison complète
+   - Optimise SPY, EUR/USD, BTC-USD
+   - Compare les 2 méthodes pour CHAQUE actif
+   - Tableau récapitulatif des écarts
+   - Identifie les incohérences entre bibliothèques
+
+Votre choix (1-3): 1
+Téléchargement des données BTC-USD de 2020-10-20 à 2025-10-19...
+✓ 1825 barres chargées (2020-10-20 à 2025-10-18)
+
+Période: 2020-10-20 à 2025-10-18
+Prix min: $11916.33 | Prix max: $124752.53
+
+======================================================================
+EXÉCUTION DES BACKTESTS
+======================================================================
+
+📌 Utilisation des paramètres par défaut
+
+1. Backtesting Manuel avec TA-Lib...
+   ✓ Rendement: 127.76%
+   ✓ Drawdown Max: -76.63%
+   ✓ Trades: 1 (Win: 1, Loss: 0)
+   ✓ Sharpe Ratio: 0.434
+
+2. Backtesting avec Library backtesting.py...
+   💡 Trading fractionnel activé (prix: $11916.33 - $124752.53)
+
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+
+/usr/local/lib/python3.12/dist-packages/backtesting/lib.py:548: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  result = super().run(**kwargs)
+
+   ✓ Rendement: 127.94%
+   ✓ Drawdown Max: -76.63%
+   ✓ Trades: 0 (Win: 0, Loss: 0)
+   ✓ Sharpe Ratio: 0.293
+
+======================================================================
+TABLEAU COMPARATIF
+======================================================================
+
+              Metric Manuel (TA-Lib) Backtesting.py Écart (%)
+     Capital Initial        $1000.00       $1000.00     0.00%
+       Capital Final        $2277.62       $2279.39     0.08%
+ Rendement Total (%)         127.76%        127.94%     0.14%
+    Drawdown Max (%)         -76.63%        -76.63%     0.00%
+    Nombre de Trades               1              0  -100.00%
+     Trades Gagnants               1              0  -100.00%
+     Trades Perdants               0              0       N/A
+Taux de Réussite (%)         100.00%           nan%      nan%
+
+======================================================================
+ANALYSE DES ÉCARTS ET CONCLUSIONS
+======================================================================
+
+📊 Écart de rendement: 0.18 points de pourcentage
+📊 Écart de trades: 1 trades
+📊 Écart capital final: $1.77
+📊 Écart Sharpe Ratio: 0.141
+
+✅ CONCLUSION: Les méthodes sont TRÈS COHÉRENTES
+   - Les deux implémentations produisent des résultats similaires
+   - Vous pouvez utiliser l'une ou l'autre avec confiance
+
+🔍 Raisons possibles des écarts:
+   • Timing exact de l'exécution des ordres (même barre vs barre suivante)
+   • Gestion des frais de commission (appliqués différemment)
+   • Arrondis dans les calculs (précision float)
+   • Gestion des positions partielles vs complètes
+   • Initialisation des indicateurs (premières barres)
+
+######################################################################################
+
+Votre choix (1-3): 3
+
+======================================================================
+MODE D'EXÉCUTION
+======================================================================
+1. Backtest rapide (paramètres par défaut)
+   - Compare Manuel vs Backtesting.py avec paramètres standards
+
+2. Backtest optimisé (1 actif)
+   - Optimise les paramètres (ou charge le cache)
+   - Compare Manuel vs Backtesting.py avec paramètres optimaux
+   - Génère les graphiques détaillés
+
+3. Optimisation multi-actifs + Comparaison complète
+   - Optimise SPY, EUR/USD, BTC-USD
+   - Compare les 2 méthodes pour CHAQUE actif
+   - Tableau récapitulatif des écarts
+   - Identifie les incohérences entre bibliothèques
+
+Votre choix (1-3): 2
+Téléchargement des données BTC-USD de 2020-10-20 à 2025-10-19...
+✓ 1825 barres chargées (2020-10-20 à 2025-10-18)
+
+Période: 2020-10-20 à 2025-10-18
+Prix min: $11916.33 | Prix max: $124752.53
+
+======================================================================
+📦 OPTIMISATION EN CACHE TROUVÉE
+======================================================================
+Date de l'optimisation: 2025-10-19 20:54:40
+
+Paramètres optimaux:
+  • rsi_length: 7
+  • rsi_oversold: 15
+  • fast_ma: 10
+  • slow_ma: 50
+  • adx_trend_strength: 25
+
+Sharpe Ratio: 0.832
+Rendement: 483.54%
+Trades: 9
+
+❌ Erreur: 'all_results'
+
+/tmp/ipython-input-2499384289.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+Traceback (most recent call last):
+  File "/tmp/ipython-input-2499384289.py", line 1079, in <cell line: 0>
+    optimization['all_results'].to_csv(f'optimization_results_{symbol.replace("=", "_").replace("-", "_")}.csv', index=False)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^
+KeyError: 'all_results'
+
+
+APRES CORRECTIONS :
+
+La fenetre d'input est toujours presente apres que la seconde option soit choisie.
+
+/content/noname_backtest.py:466: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+
+
+/usr/local/lib/python3.12/dist-packages/backtesting/_plotting.py:55: UserWarning: Jupyter Notebook detected. 
+Setting Bokeh output to notebook. This may not work in Jupyter clients without JavaScript support, such as old IDEs. Reset with `backtesting.set_bokeh_output(notebook=False)`.
+
+  warnings.warn('Jupyter Notebook detected. '
+
+======================================================================
+NONAME STRATEGY - BACKTEST AVEC DONNÉES RÉELLES
+======================================================================
+
+Choisissez un actif à tester:
+  1. S&P 500 ETF (SPY)
+  2. EUR/USD (EURUSD=X)
+  3. Bitcoin (BTC-USD)
+
+Votre choix (1-3): 2
+
+======================================================================
+MODE D'EXÉCUTION
+======================================================================
+1. Backtest rapide (paramètres par défaut)
+   - Compare Manuel vs Backtesting.py avec paramètres standards
+
+2. Backtest optimisé (1 actif)
+   - Optimise les paramètres (ou charge le cache)
+   - Compare Manuel vs Backtesting.py avec paramètres optimaux
+   - Génère les graphiques détaillés
+
+3. Optimisation multi-actifs + Comparaison complète
+   - Optimise SPY, EUR/USD, BTC-USD
+   - Compare les 2 méthodes pour CHAQUE actif
+   - Tableau récapitulatif des écarts
+   - Identifie les incohérences entre bibliothèques
+
+Votre choix (1-3): 2
+Téléchargement des données EURUSD=X de 2020-10-20 à 2025-10-19...
+/content/noname_backtest.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+✓ 1301 barres chargées (2020-10-20 à 2025-10-17)
+
+Période: 2020-10-20 à 2025-10-17
+Prix min: $0.96 | Prix max: $1.23
+
+======================================================================
+OPTIMISATION DES PARAMÈTRES (Maximiser Sharpe Ratio)
+======================================================================
+
+Espace de recherche:
+  • rsi_length: [7, 14, 21]
+  • rsi_oversold: [15, 20, 25, 30]
+  • fast_ma: [10, 15, 23, 30, 50]
+  • slow_ma: [50, 100, 123, 150, 200]
+  • adx_trend_strength: [15, 20, 25, 30]
+
+📊 Total de combinaisons à tester: 1200
+
+⏳ Optimisation en cours...
+  Progress: 50/1200 combinaisons testées...
+  ...
+  Progress: 1150/1200 combinaisons testées...
+
+✓ Optimisation terminée: 1152 combinaisons testées
+✓ Combinaisons valides: 1122
+
+======================================================================
+🏆 MEILLEURS PARAMÈTRES TROUVÉS
+======================================================================
+
+Sharpe Ratio: 0.124
+Rendement Total: 13.93%
+Drawdown Max: -9.01%
+Nombre de Trades: 2
+
+Paramètres optimaux:
+  • rsi_length: 14
+  • rsi_oversold: 15
+  • fast_ma: 15
+  • slow_ma: 123
+  • adx_trend_strength: 15
+
+======================================================================
+📊 TOP 5 DES MEILLEURES COMBINAISONS
+======================================================================
+ rsi_length  rsi_oversold  fast_ma  slow_ma  adx_trend_strength  sharpe_ratio  total_return  trades
+         14            15       15      123                  15      0.123755     13.930964       2
+         21            15       15      123                  15      0.123755     13.930964       2
+         14            20       15      123                  15      0.123755     13.930964       2
+         21            20       15      123                  15      0.123755     13.930964       2
+         21            25       15      123                  15      0.123755     13.930964       2
+
+✓ Optimisation sauvegardée dans le cache
+
+✓ Tous les résultats sauvegardés: optimization_results_EURUSD_X.csv
+
+======================================================================
+EXÉCUTION DES BACKTESTS
+======================================================================
+
+🎯 Utilisation des paramètres optimisés:
+   rsi_length: 14
+   rsi_oversold: 15
+   fast_ma: 15
+   slow_ma: 123
+   adx_trend_strength: 15
+
+1. Backtesting Manuel avec TA-Lib...
+   ✓ Rendement: 13.93%
+   ✓ Drawdown Max: -9.01%
+   ✓ Trades: 2 (Win: 2, Loss: 0)
+   ✓ Sharpe Ratio: 0.123
+
+2. Backtesting avec Library backtesting.py...
+/content/noname_backtest.py:466: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  stats = bt.run()
+   ✓ Rendement: 12.59%
+   ✓ Drawdown Max: -9.51%
+   ✓ Trades: 1 (Win: 1, Loss: 0)
+   ✓ Sharpe Ratio: 0.411
+
+======================================================================
+TABLEAU COMPARATIF
+======================================================================
+
+              Metric Manuel (TA-Lib) Backtesting.py Écart (%)
+     Capital Initial        $1000.00       $1000.00     0.00%
+       Capital Final        $1139.31       $1125.92    -1.18%
+ Rendement Total (%)          13.93%         12.59%    -9.61%
+    Drawdown Max (%)          -9.01%         -9.51%    -5.59%
+    Nombre de Trades               2              1   -50.00%
+     Trades Gagnants               2              1   -50.00%
+     Trades Perdants               0              0       N/A
+Taux de Réussite (%)         100.00%        100.00%     0.00%
+
+======================================================================
+ANALYSE DES ÉCARTS ET CONCLUSIONS
+======================================================================
+
+📊 Écart de rendement: 1.34 points de pourcentage
+📊 Écart de trades: 1 trades
+📊 Écart capital final: $13.39
+📊 Écart Sharpe Ratio: 0.288
+
+✅ CONCLUSION: Les méthodes sont TRÈS COHÉRENTES
+   - Les deux implémentations produisent des résultats similaires
+   - Vous pouvez utiliser l'une ou l'autre avec confiance
+
+🔍 Raisons possibles des écarts:
+   • Timing exact de l'exécution des ordres (même barre vs barre suivante)
+   • Gestion des frais de commission (appliqués différemment)
+   • Arrondis dans les calculs (précision float)
+   • Gestion des positions partielles vs complètes
+   • Initialisation des indicateurs (premières barres)
+
+======================================================================
+DÉTAIL DES TRADES (Méthode Manuelle)
+======================================================================
+
+Trade #1:
+  Entrée: 2022-11-22 00:00:00 @ $1.02
+  Sortie: 2024-04-05 00:00:00 @ $1.08
+  P&L: $57.30 (5.73%)
+
+Trade #2:
+  Entrée: 2024-06-03 00:00:00 @ $1.09
+  Sortie: 2025-10-17 00:00:00 @ $1.17
+  P&L: $82.01 (7.76%)
+
+======================================================================
+Génération des graphiques...
+✓ Graphiques sauvegardés: backtest_comparison_EURUSD_X.png
+<Figure size 1600x1000 with 4 Axes>
+
+################################################################################
+
+Votre choix (1-3): 1
+
+======================================================================
+MODE D'EXÉCUTION
+======================================================================
+1. Backtest rapide (paramètres par défaut)
+   - Compare Manuel vs Backtesting.py avec paramètres standards
+
+2. Backtest optimisé (1 actif)
+   - Optimise les paramètres (ou charge le cache)
+   - Compare Manuel vs Backtesting.py avec paramètres optimaux
+   - Génère les graphiques détaillés
+
+3. Optimisation multi-actifs + Comparaison complète
+   - Optimise SPY, EUR/USD, BTC-USD
+   - Compare les 2 méthodes pour CHAQUE actif
+   - Tableau récapitulatif des écarts
+   - Identifie les incohérences entre bibliothèques
+
+Votre choix (1-3): 2
+Téléchargement des données SPY de 2020-10-20 à 2025-10-19...
+/content/noname_backtest.py:109: FutureWarning: YF.download() has changed argument auto_adjust default to True
+  data = yf.download(symbol, start=start_date, end=end_date, interval=interval, progress=False)
+✓ 1255 barres chargées (2020-10-20 à 2025-10-17)
+
+Période: 2020-10-20 à 2025-10-17
+Prix min: $304.42 | Prix max: $673.11
+
+======================================================================
+OPTIMISATION DES PARAMÈTRES (Maximiser Sharpe Ratio)
+======================================================================
+
+Espace de recherche:
+  • rsi_length: [7, 14, 21]
+  • rsi_oversold: [15, 20, 25, 30]
+  • fast_ma: [10, 15, 23, 30, 50]
+  • slow_ma: [50, 100, 123, 150, 200]
+  • adx_trend_strength: [15, 20, 25, 30]
+
+📊 Total de combinaisons à tester: 1200
+
+⏳ Optimisation en cours...
+  Progress: 50/1200 combinaisons testées...
+  Progress: 100/1200 combinaisons testées...
+  Progress: 150/1200 combinaisons testées...
+  Progress: 200/1200 combinaisons testées...
+  Progress: 250/1200 combinaisons testées...
+  Progress: 300/1200 combinaisons testées...
+  Progress: 350/1200 combinaisons testées...
+  Progress: 400/1200 combinaisons testées...
+  Progress: 450/1200 combinaisons testées...
+  Progress: 500/1200 combinaisons testées...
+  Progress: 550/1200 combinaisons testées...
+  Progress: 600/1200 combinaisons testées...
+  Progress: 650/1200 combinaisons testées...
+  Progress: 700/1200 combinaisons testées...
+  Progress: 750/1200 combinaisons testées...
+  Progress: 800/1200 combinaisons testées...
+  Progress: 850/1200 combinaisons testées...
+  Progress: 900/1200 combinaisons testées...
+  Progress: 950/1200 combinaisons testées...
+  Progress: 1000/1200 combinaisons testées...
+  Progress: 1050/1200 combinaisons testées...
+  Progress: 1100/1200 combinaisons testées...
+  Progress: 1150/1200 combinaisons testées...
+
+✓ Optimisation terminée: 1152 combinaisons testées
+✓ Combinaisons valides: 1047
+
+======================================================================
+🏆 MEILLEURS PARAMÈTRES TROUVÉS
+======================================================================
+
+Sharpe Ratio: 1.003
+Rendement Total: 103.86%
+Drawdown Max: -18.76%
+Nombre de Trades: 4
+
+Paramètres optimaux:
+  • rsi_length: 14
+  • rsi_oversold: 30
+  • fast_ma: 30
+  • slow_ma: 100
+  • adx_trend_strength: 30
+
+======================================================================
+📊 TOP 5 DES MEILLEURES COMBINAISONS
+======================================================================
+ rsi_length  rsi_oversold  fast_ma  slow_ma  adx_trend_strength  sharpe_ratio  total_return  trades
+         14            30       30      100                  30      1.003321    103.857350       4
+         14            30       23      200                  30      0.974499    102.819153       3
+          7            20       23      200                  30      0.943010     98.837666       3
+         14            25       10       50                  20      0.903303     75.287204       4
+         14            30       30      123                  30      0.891179     83.106967       4
+
+✓ Optimisation sauvegardée dans le cache
+
+✓ Tous les résultats sauvegardés: optimization_results_SPY.csv
+
+======================================================================
+EXÉCUTION DES BACKTESTS
+======================================================================
+
+🎯 Utilisation des paramètres optimisés:
+   rsi_length: 14
+   rsi_oversold: 30
+   fast_ma: 30
+   slow_ma: 100
+   adx_trend_strength: 30
+
+1. Backtesting Manuel avec TA-Lib...
+   ✓ Rendement: 103.86%
+   ✓ Drawdown Max: -18.76%
+   ✓ Trades: 4 (Win: 3, Loss: 1)
+   ✓ Sharpe Ratio: 1.003
+
+2. Backtesting avec Library backtesting.py...
+   💡 Trading fractionnel activé (prix: $304.42 - $673.11)
+/usr/local/lib/python3.12/dist-packages/backtesting/lib.py:548: UserWarning: Some trades remain open at the end of backtest. Use `Backtest(..., finalize_trades=True)` to close them and include them in stats.
+  result = super().run(**kwargs)
+   ✓ Rendement: 103.39%
+   ✓ Drawdown Max: -18.76%
+   ✓ Trades: 3 (Win: 1, Loss: 1)
+   ✓ Sharpe Ratio: 1.010
+
+======================================================================
+TABLEAU COMPARATIF
+======================================================================
+
+              Metric Manuel (TA-Lib) Backtesting.py Écart (%)
+     Capital Initial        $1000.00       $1000.00     0.00%
+       Capital Final        $2038.57       $2033.91    -0.23%
+ Rendement Total (%)         103.86%        103.39%    -0.45%
+    Drawdown Max (%)         -18.76%        -18.76%     0.00%
+    Nombre de Trades               4              3   -25.00%
+     Trades Gagnants               3              1   -66.67%
+     Trades Perdants               1              1     0.00%
+Taux de Réussite (%)          75.00%         66.67%   -11.11%
+
+======================================================================
+ANALYSE DES ÉCARTS ET CONCLUSIONS
+======================================================================
+
+📊 Écart de rendement: 0.47 points de pourcentage
+📊 Écart de trades: 1 trades
+📊 Écart capital final: $4.67
+📊 Écart Sharpe Ratio: 0.007
+
+✅ CONCLUSION: Les méthodes sont TRÈS COHÉRENTES
+   - Les deux implémentations produisent des résultats similaires
+   - Vous pouvez utiliser l'une ou l'autre avec confiance
+
+🔍 Raisons possibles des écarts:
+   • Timing exact de l'exécution des ordres (même barre vs barre suivante)
+   • Gestion des frais de commission (appliqués différemment)
+   • Arrondis dans les calculs (précision float)
+   • Gestion des positions partielles vs complètes
+   • Initialisation des indicateurs (premières barres)
+
+======================================================================
+DÉTAIL DES TRADES (Méthode Manuelle)
+======================================================================
+
+Trade #1:
+  Entrée: 2022-01-21 00:00:00 @ $415.52
+  Sortie: 2022-02-11 00:00:00 @ $417.87
+  P&L: $5.26 (0.53%)
+
+Trade #2:
+  Entrée: 2022-09-23 00:00:00 @ $353.12
+  Sortie: 2022-09-29 00:00:00 @ $348.17
+  P&L: $-14.49 (-1.44%)
+
+Trade #3:
+  Entrée: 2022-09-30 00:00:00 @ $342.79
+  Sortie: 2023-10-11 00:00:00 @ $425.33
+  P&L: $238.08 (24.03%)
+
+Trade #4:
+  Entrée: 2023-10-27 00:00:00 @ $400.33
+  Sortie: 2025-10-17 00:00:00 @ $664.39
+  P&L: $809.72 (65.89%)
+
+======================================================================
+Génération des graphiques...
+✓ Graphiques sauvegardés: backtest_comparison_SPY.png
+<Figure size 1600x1000 with 4 Axes>

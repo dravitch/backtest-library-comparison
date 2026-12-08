@@ -1,0 +1,706 @@
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs BACKTRADER
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 5
+📥 Téléchargement BTC-USD (2023-11-30 → 2025-10-23)...
+✓ 16631 barres chargées
+
+🔍 Optimisation avec Backtrader...
+   Espace: 1600 combinaisons
+   Progress: 160/1600 (10%) - Valid: 158
+   Progress: 320/1600 (20%) - Valid: 316
+   Progress: 480/1600 (30%) - Valid: 474
+   Progress: 640/1600 (40%) - Valid: 633
+   Progress: 800/1600 (50%) - Valid: 791
+   Progress: 960/1600 (60%) - Valid: 949
+   Progress: 1120/1600 (70%) - Valid: 1108
+   Progress: 1280/1600 (80%) - Valid: 1266
+   Progress: 1440/1600 (90%) - Valid: 1424
+
+   Total testé: 1536
+   Résultats valides: 1520
+
+🏆 Meilleur Sharpe: 11.191
+   Rendement: 8.69%
+   Trades: 64
+
+   Paramètres:
+   • rsi_length: 10
+   • rsi_oversold: 20
+   • fast_ma: 15
+   • slow_ma: 50
+   • adx_threshold: 25
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 0.19%
+   ✓ Trades: 65
+   ✓ Sharpe: 0.031
+
+2️⃣  Backtrader...
+BUY  @ 2023-12-11 | Price: 41931.34 | RSI: 9.9
+SELL @ 2023-12-15 | Price: 41850.70
+BUY  @ 2023-12-18 | Price: 40888.78 | RSI: 18.9
+SELL @ 2023-12-22 | Price: 43674.75
+BUY  @ 2023-12-24 | Price: 43052.05 | RSI: 18.4
+SELL @ 2023-12-26 | Price: 42688.45
+BUY  @ 2023-12-27 | Price: 43197.74 | RSI: 68.2
+SELL @ 2024-01-06 | Price: 43743.03
+BUY  @ 2024-01-12 | Price: 43569.78 | RSI: 15.0
+SELL @ 2024-01-17 | Price: 42596.01
+BUY  @ 2024-01-18 | Price: 40950.91 | RSI: 16.8
+SELL @ 2024-01-22 | Price: 41298.58
+BUY  @ 2024-01-22 | Price: 40765.05 | RSI: 18.9
+SELL @ 2024-01-25 | Price: 39937.80
+BUY  @ 2024-02-02 | Price: 43189.73 | RSI: 64.6
+SELL @ 2024-02-03 | Price: 43057.93
+BUY  @ 2024-02-17 | Price: 50850.43 | RSI: 16.1
+SELL @ 2024-02-20 | Price: 51592.96
+BUY  @ 2024-02-26 | Price: 53495.93 | RSI: 84.9
+SELL @ 2024-03-01 | Price: 61944.65
+BUY  @ 2024-03-14 | Price: 69724.59 | RSI: 18.7
+BUY  @ 2024-03-14 | Price: 69209.32 | RSI: 16.4
+BUY  @ 2024-03-19 | Price: 63463.10 | RSI: 16.7
+SELL @ 2024-03-22 | Price: 65859.63
+BUY  @ 2024-03-22 | Price: 62892.80 | RSI: 17.8
+BUY  @ 2024-03-22 | Price: 62685.68 | RSI: 16.9
+SELL @ 2024-03-27 | Price: 69985.21
+BUY  @ 2024-04-02 | Price: 65460.55 | RSI: 17.3
+BUY  @ 2024-04-02 | Price: 65327.59 | RSI: 16.5
+SELL @ 2024-04-04 | Price: 65599.29
+BUY  @ 2024-04-09 | Price: 68621.57 | RSI: 17.2
+SELL @ 2024-04-24 | Price: 64549.55
+BUY  @ 2024-04-24 | Price: 63997.36 | RSI: 19.9
+SELL @ 2024-04-26 | Price: 63688.35
+BUY  @ 2024-04-28 | Price: 63900.69 | RSI: 64.1
+SELL @ 2024-04-29 | Price: 62539.74
+BUY  @ 2024-04-30 | Price: 59120.07 | RSI: 15.3
+SELL @ 2024-05-06 | Price: 63572.67
+BUY  @ 2024-05-10 | Price: 62829.19 | RSI: 62.7
+SELL @ 2024-05-19 | Price: 66041.52
+BUY  @ 2024-06-09 | Price: 69648.70 | RSI: 63.6
+SELL @ 2024-06-11 | Price: 68217.64
+BUY  @ 2024-06-11 | Price: 67619.15 | RSI: 19.9
+SELL @ 2024-06-17 | Price: 65805.01
+BUY  @ 2024-06-21 | Price: 63642.78 | RSI: 17.7
+SELL @ 2024-06-23 | Price: 64083.97
+BUY  @ 2024-06-23 | Price: 63208.93 | RSI: 16.5
+SELL @ 2024-06-26 | Price: 60881.34
+BUY  @ 2024-07-03 | Price: 60876.35 | RSI: 19.7
+SELL @ 2024-07-07 | Price: 56420.74
+BUY  @ 2024-07-08 | Price: 55236.27 | RSI: 17.8
+SELL @ 2024-07-11 | Price: 58318.52
+BUY  @ 2024-07-19 | Price: 66437.31 | RSI: 82.7
+SELL @ 2024-07-23 | Price: 66868.29
+BUY  @ 2024-07-26 | Price: 67049.49 | RSI: 78.3
+SELL @ 2024-08-07 | Price: 55041.61
+BUY  @ 2024-08-11 | Price: 58559.12 | RSI: 12.1
+SELL @ 2024-08-21 | Price: 59290.37
+BUY  @ 2024-08-27 | Price: 61659.88 | RSI: 19.9
+SELL @ 2024-09-03 | Price: 58095.38
+BUY  @ 2024-09-04 | Price: 56651.60 | RSI: 19.8
+SELL @ 2024-09-11 | Price: 55838.64
+BUY  @ 2024-09-16 | Price: 58679.85 | RSI: 15.5
+SELL @ 2024-09-21 | Price: 62890.35
+BUY  @ 2024-09-30 | Price: 64403.32 | RSI: 16.1
+SELL @ 2024-10-06 | Price: 61952.36
+BUY  @ 2024-10-11 | Price: 61812.63 | RSI: 79.3
+SELL @ 2024-10-13 | Price: 62218.49
+BUY  @ 2024-10-21 | Price: 67344.19 | RSI: 19.0
+SELL @ 2024-10-31 | Price: 71193.92
+BUY  @ 2024-11-03 | Price: 68144.21 | RSI: 16.3
+SELL @ 2024-11-04 | Price: 67607.92
+BUY  @ 2024-11-25 | Price: 94745.85 | RSI: 20.0
+SELL @ 2024-11-30 | Price: 96491.30
+BUY  @ 2024-12-19 | Price: 97021.62 | RSI: 17.4
+SELL @ 2024-12-22 | Price: 96071.20
+BUY  @ 2024-12-24 | Price: 98536.81 | RSI: 79.5
+SELL @ 2025-01-05 | Price: 98006.15
+BUY  @ 2025-01-07 | Price: 97960.39 | RSI: 13.4
+SELL @ 2025-01-12 | Price: 94512.98
+BUY  @ 2025-01-13 | Price: 90930.45 | RSI: 18.0
+SELL @ 2025-01-23 | Price: 102839.57
+BUY  @ 2025-01-26 | Price: 102545.53 | RSI: 12.3
+SELL @ 2025-01-31 | Price: 104414.38
+BUY  @ 2025-02-03 | Price: 101774.71 | RSI: 71.0
+SELL @ 2025-02-05 | Price: 98166.97
+BUY  @ 2025-02-11 | Price: 95507.02 | RSI: 19.7
+SELL @ 2025-02-13 | Price: 95294.98
+BUY  @ 2025-02-21 | Price: 94966.31 | RSI: 18.5
+SELL @ 2025-03-07 | Price: 88077.88
+BUY  @ 2025-03-09 | Price: 83788.20 | RSI: 16.5
+SELL @ 2025-03-13 | Price: 79976.37
+BUY  @ 2025-03-16 | Price: 82430.28 | RSI: 16.0
+SELL @ 2025-03-18 | Price: 82744.73
+BUY  @ 2025-03-19 | Price: 83870.39 | RSI: 70.3
+SELL @ 2025-03-21 | Price: 84726.24
+BUY  @ 2025-03-28 | Price: 85196.10 | RSI: 19.5
+SELL @ 2025-04-03 | Price: 83038.41
+BUY  @ 2025-04-06 | Price: 80709.66 | RSI: 15.5
+SELL @ 2025-04-11 | Price: 80762.49
+BUY  @ 2025-04-20 | Price: 84126.89 | RSI: 19.7
+SELL @ 2025-04-24 | Price: 93094.26
+BUY  @ 2025-05-26 | Price: 109657.28 | RSI: 73.9
+SELL @ 2025-05-28 | Price: 109004.89
+BUY  @ 2025-06-05 | Price: 100587.24 | RSI: 16.9
+SELL @ 2025-06-11 | Price: 108727.84
+BUY  @ 2025-06-13 | Price: 103938.21 | RSI: 19.6
+SELL @ 2025-06-15 | Price: 104788.01
+BUY  @ 2025-06-17 | Price: 104966.62 | RSI: 20.0
+SELL @ 2025-06-19 | Price: 104368.09
+BUY  @ 2025-06-21 | Price: 102276.65 | RSI: 19.7
+SELL @ 2025-06-27 | Price: 107170.45
+BUY  @ 2025-07-02 | Price: 108195.69 | RSI: 73.3
+SELL @ 2025-07-04 | Price: 108779.05
+BUY  @ 2025-07-25 | Price: 115427.60 | RSI: 17.3
+SELL @ 2025-07-31 | Price: 116111.19
+BUY  @ 2025-08-01 | Price: 115435.42 | RSI: 18.9
+SELL @ 2025-08-05 | Price: 114370.30
+BUY  @ 2025-08-14 | Price: 118488.84 | RSI: 19.7
+SELL @ 2025-08-24 | Price: 114826.48
+BUY  @ 2025-08-24 | Price: 112449.15 | RSI: 12.6
+SELL @ 2025-08-29 | Price: 111270.17
+BUY  @ 2025-08-29 | Price: 109629.13 | RSI: 19.7
+SELL @ 2025-09-01 | Price: 107628.61
+BUY  @ 2025-09-05 | Price: 112289.56 | RSI: 62.6
+SELL @ 2025-09-06 | Price: 110879.09
+BUY  @ 2025-09-10 | Price: 113865.60 | RSI: 78.7
+SELL @ 2025-09-14 | Price: 115422.40
+BUY  @ 2025-09-22 | Price: 112948.82 | RSI: 16.2
+SELL @ 2025-09-27 | Price: 109464.72
+BUY  @ 2025-10-10 | Price: 118343.83 | RSI: 19.6
+SELL @ 2025-10-22 | Price: 108066.22
+
+📊 Résultat Backtrader:
+   Trades: 64
+   Final: $1090.75
+   Return: 8.69%
+   ✓ Rendement: 8.69%
+   ✓ Trades: 64
+   ✓ Sharpe: 11.191
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 258
+   • Total signaux de sortie: 146
+   • Signaux conflictuels (entry & exit même jour): 3
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 8.49%
+📊 Écart trades: 1
+📊 Écart Sharpe: 11.159
+
+✅ COHÉRENT (écart rendement < 10%)
+
+✓ Graphiques: noname_bt_BTC_USD.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs BACKTRADER
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 1
+📥 Téléchargement SPY (2020-10-24 → 2025-10-23)...
+✓ 1254 barres chargées
+
+🔍 Optimisation avec Backtrader...
+   Espace: 1200 combinaisons
+   Progress: 120/1200 (10%) - Valid: 93
+   Progress: 240/1200 (20%) - Valid: 186
+   Progress: 360/1200 (30%) - Valid: 277
+   Progress: 480/1200 (40%) - Valid: 322
+   Progress: 600/1200 (50%) - Valid: 372
+   Progress: 720/1200 (60%) - Valid: 442
+   Progress: 840/1200 (70%) - Valid: 507
+   Progress: 960/1200 (80%) - Valid: 545
+   Progress: 1080/1200 (90%) - Valid: 595
+
+   Total testé: 1152
+   Résultats valides: 621
+
+🏆 Meilleur Sharpe: 1.355
+   Rendement: 56.11%
+   Trades: 6
+
+   Paramètres:
+   • rsi_length: 7
+   • rsi_oversold: 25
+   • fast_ma: 10
+   • slow_ma: 123
+   • adx_threshold: 30
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 80.50%
+   ✓ Trades: 6
+   ✓ Sharpe: 0.837
+
+2️⃣  Backtrader...
+BUY  @ 2021-09-20 | Price: 410.34 | RSI: 21.6
+BUY  @ 2021-09-21 | Price: 409.95 | RSI: 21.1
+BUY  @ 2022-01-19 | Price: 428.58 | RSI: 20.9
+BUY  @ 2022-01-20 | Price: 423.84 | RSI: 17.1
+SELL @ 2022-01-26 | Price: 411.15
+BUY  @ 2022-01-27 | Price: 409.12 | RSI: 13.0
+BUY  @ 2022-02-23 | Price: 400.31 | RSI: 23.4
+SELL @ 2022-04-11 | Price: 418.66
+BUY  @ 2022-04-26 | Price: 395.99 | RSI: 22.2
+BUY  @ 2022-04-27 | Price: 397.10 | RSI: 24.7
+BUY  @ 2022-06-13 | Price: 356.87 | RSI: 21.7
+BUY  @ 2022-06-14 | Price: 355.80 | RSI: 21.2
+BUY  @ 2022-06-16 | Price: 348.93 | RSI: 23.0
+SELL @ 2022-09-01 | Price: 378.89
+BUY  @ 2022-09-02 | Price: 374.89 | RSI: 22.9
+BUY  @ 2022-09-06 | Price: 373.48 | RSI: 21.6
+SELL @ 2022-12-22 | Price: 367.05
+BUY  @ 2023-03-10 | Price: 372.06 | RSI: 24.7
+SELL @ 2023-10-03 | Price: 410.97
+BUY  @ 2023-10-26 | Price: 402.16 | RSI: 22.7
+BUY  @ 2023-10-27 | Price: 400.33 | RSI: 21.0
+BUY  @ 2024-04-17 | Price: 491.44 | RSI: 23.2
+BUY  @ 2024-04-18 | Price: 490.43 | RSI: 22.1
+SELL @ 2025-03-07 | Price: 570.92
+BUY  @ 2025-03-10 | Price: 555.71 | RSI: 23.7
+
+📊 Résultat Backtrader:
+   Trades: 6
+   Final: $1752.64
+   Return: 56.11%
+   ✓ Rendement: 56.11%
+   ✓ Trades: 6
+   ✓ Sharpe: 1.355
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 49
+   • Total signaux de sortie: 6
+   • Signaux conflictuels (entry & exit même jour): 2
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 24.39%
+📊 Écart trades: 0
+📊 Écart Sharpe: 0.518
+
+❌ INCOHÉRENT
+   Écart rendement: 24.4% (max: 20%)
+   Écart trades: 0 (max: 3)
+
+✓ Graphiques: noname_bt_SPY.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs BACKTRADER
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 2
+📥 Téléchargement EURUSD=X (2020-10-24 → 2025-10-23)...
+✓ 1300 barres chargées
+
+🔍 Optimisation avec Backtrader...
+   Espace: 1200 combinaisons
+   Progress: 120/1200 (10%) - Valid: 101
+   Progress: 240/1200 (20%) - Valid: 202
+   Progress: 360/1200 (30%) - Valid: 302
+   Progress: 480/1200 (40%) - Valid: 386
+   Progress: 600/1200 (50%) - Valid: 475
+   Progress: 720/1200 (60%) - Valid: 576
+   Progress: 840/1200 (70%) - Valid: 665
+   Progress: 960/1200 (80%) - Valid: 747
+   Progress: 1080/1200 (90%) - Valid: 836
+
+   Total testé: 1152
+   Résultats valides: 895
+
+🏆 Meilleur Sharpe: 0.803
+   Rendement: 2.31%
+   Trades: 3
+
+   Paramètres:
+   • rsi_length: 14
+   • rsi_oversold: 25
+   • fast_ma: 10
+   • slow_ma: 50
+   • adx_threshold: 30
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 1.09%
+   ✓ Trades: 3
+   ✓ Sharpe: 0.070
+
+2️⃣  Backtrader...
+BUY  @ 2021-11-25 | Price: 1.12 | RSI: 24.4
+SELL @ 2022-01-31 | Price: 1.12
+BUY  @ 2022-03-07 | Price: 1.09 | RSI: 21.4
+SELL @ 2022-06-14 | Price: 1.04
+BUY  @ 2022-07-12 | Price: 1.00 | RSI: 22.9
+SELL @ 2023-02-17 | Price: 1.07
+
+📊 Résultat Backtrader:
+   Trades: 3
+   Final: $1023.39
+   Return: 2.31%
+   ✓ Rendement: 2.31%
+   ✓ Trades: 3
+   ✓ Sharpe: 0.803
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 8
+   • Total signaux de sortie: 16
+   • Signaux conflictuels (entry & exit même jour): 0
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 1.22%
+📊 Écart trades: 0
+📊 Écart Sharpe: 0.733
+
+✅ COHÉRENT (écart rendement < 40%)
+   ⚠️  Seulement 3 trades - validation limitée
+
+✓ Graphiques: noname_bt_EURUSD_X.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs BACKTRADER
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 3
+📥 Téléchargement BTC-USD (2020-10-24 → 2025-10-23)...
+✓ 1824 barres chargées
+📦 Cache trouvé - Chargement des paramètres optimaux
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 416.79%
+   ✓ Trades: 8
+   ✓ Sharpe: 0.840
+
+2️⃣  Backtrader...
+BUY  @ 2021-05-19 | Price: 37002.44 | RSI: 11.7
+SELL @ 2021-11-25 | Price: 57274.68
+BUY  @ 2022-01-21 | Price: 36457.32 | RSI: 12.0
+SELL @ 2022-02-26 | Price: 39105.15
+BUY  @ 2022-06-13 | Price: 22487.39 | RSI: 12.5
+SELL @ 2022-08-27 | Price: 20041.74
+BUY  @ 2022-11-09 | Price: 15880.78 | RSI: 13.7
+SELL @ 2022-12-29 | Price: 16642.34
+BUY  @ 2023-03-09 | Price: 20363.02 | RSI: 13.6
+SELL @ 2023-05-12 | Price: 26804.99
+BUY  @ 2023-06-24 | Price: 30548.70 | RSI: 81.8
+SELL @ 2023-08-02 | Price: 29151.96
+BUY  @ 2023-08-17 | Price: 26664.55 | RSI: 10.3
+SELL @ 2024-01-23 | Price: 39845.55
+BUY  @ 2024-06-24 | Price: 60277.41 | RSI: 10.6
+SELL @ 2025-06-25 | Price: 107361.26
+
+📊 Résultat Backtrader:
+   Trades: 8
+   Final: $5337.03
+   Return: 167.47%
+   ✓ Rendement: 167.47%
+   ✓ Trades: 8
+   ✓ Sharpe: 1.025
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 26
+   • Total signaux de sortie: 15
+   • Signaux conflictuels (entry & exit même jour): 1
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 249.33%
+📊 Écart trades: 0
+📊 Écart Sharpe: 0.185
+
+❌ INCOHÉRENT
+   Écart rendement: 249.3% (max: 20%)
+   Écart trades: 0 (max: 3)
+
+✓ Graphiques: noname_bt_BTC_USD.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+
+
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs BACKTRADER
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 4
+📥 Téléchargement SPY (2023-11-30 → 2025-10-23)...
+✓ 3309 barres chargées
+📦 Cache trouvé - Chargement des paramètres optimaux
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 37.74%
+   ✓ Trades: 17
+   ✓ Sharpe: 0.455
+
+2️⃣  Backtrader...
+BUY  @ 2023-12-20 | Price: 469.28 | RSI: 18.6
+SELL @ 2024-01-03 | Price: 469.71
+BUY  @ 2024-01-31 | Price: 486.14 | RSI: 22.6
+SELL @ 2024-02-21 | Price: 495.29
+BUY  @ 2024-03-05 | Price: 507.70 | RSI: 24.9
+SELL @ 2024-03-18 | Price: 514.17
+BUY  @ 2024-03-26 | Price: 518.67 | RSI: 24.3
+BUY  @ 2024-04-02 | Price: 517.17 | RSI: 16.3
+SELL @ 2024-04-05 | Price: 519.61
+BUY  @ 2024-04-12 | Price: 509.70 | RSI: 24.5
+SELL @ 2024-05-01 | Price: 500.84
+BUY  @ 2024-05-01 | Price: 501.05 | RSI: 19.1
+SELL @ 2024-05-30 | Price: 523.95
+BUY  @ 2024-05-30 | Price: 524.04 | RSI: 21.9
+SELL @ 2024-09-03 | Price: 552.14
+BUY  @ 2024-09-04 | Price: 551.22 | RSI: 22.9
+SELL @ 2024-10-03 | Price: 567.01
+BUY  @ 2024-10-23 | Price: 578.20 | RSI: 22.8
+SELL @ 2024-10-24 | Price: 578.65
+BUY  @ 2024-10-31 | Price: 571.99 | RSI: 9.4
+SELL @ 2024-11-20 | Price: 590.48
+BUY  @ 2024-12-09 | Price: 604.46 | RSI: 25.0
+SELL @ 2024-12-18 | Price: 605.63
+BUY  @ 2024-12-18 | Price: 600.08 | RSI: 22.2
+SELL @ 2025-01-07 | Price: 591.11
+BUY  @ 2025-01-10 | Price: 579.86 | RSI: 23.8
+SELL @ 2025-02-03 | Price: 597.64
+BUY  @ 2025-02-21 | Price: 602.16 | RSI: 19.4
+SELL @ 2025-04-16 | Price: 526.00
+BUY  @ 2025-04-16 | Price: 520.66 | RSI: 19.0
+SELL @ 2025-06-20 | Price: 594.93
+BUY  @ 2025-06-20 | Price: 593.55 | RSI: 22.3
+SELL @ 2025-08-07 | Price: 630.27
+BUY  @ 2025-08-19 | Price: 640.35 | RSI: 19.2
+SELL @ 2025-10-10 | Price: 655.99
+BUY  @ 2025-10-10 | Price: 653.11 | RSI: 9.6
+BUY  @ 2025-10-22 | Price: 665.42 | RSI: 23.4
+
+📊 Résultat Backtrader:
+   Trades: 17
+   Final: $1314.74
+   Return: 27.36%
+   ✓ Rendement: 27.36%
+   ✓ Trades: 17
+   ✓ Sharpe: 1.596
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 191
+   • Total signaux de sortie: 20
+   • Signaux conflictuels (entry & exit même jour): 5
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 10.38%
+📊 Écart trades: 0
+📊 Écart Sharpe: 1.142
+
+❌ INCOHÉRENT
+   Écart rendement: 10.4% (max: 10%)
+   Écart trades: 0 (max: 3)
+
+✓ Graphiques: noname_bt_SPY.png
+Figure(1600x1000)
+
+✅ Terminé !
+
+
+
+======================================================================
+NONAME STRATEGY - TA-LIB vs BACKTRADER
+======================================================================
+
+Actifs disponibles:
+  1. S&P 500 ETF
+  2. EUR/USD
+  3. Bitcoin
+  4. S&P 500 ETF (1h)
+  5. Bitcoin (1h)
+
+Votre choix (1-5): 4
+📥 Téléchargement SPY (2023-11-30 → 2025-10-23)...
+✓ 3309 barres chargées
+
+🔍 Optimisation avec Backtrader...
+   Espace: 1200 combinaisons
+   Progress: 120/1200 (10%) - Valid: 99
+   Progress: 240/1200 (20%) - Valid: 196
+   Progress: 360/1200 (30%) - Valid: 293
+   Progress: 480/1200 (40%) - Valid: 385
+   Progress: 600/1200 (50%) - Valid: 477
+   Progress: 720/1200 (60%) - Valid: 569
+   Progress: 840/1200 (70%) - Valid: 662
+   Progress: 960/1200 (80%) - Valid: 751
+   Progress: 1080/1200 (90%) - Valid: 843
+
+   Total testé: 1152
+   Résultats valides: 895
+
+🏆 Meilleur Sharpe: 1.596
+   Rendement: 27.36%
+   Trades: 17
+
+   Paramètres:
+   • rsi_length: 7
+   • rsi_oversold: 25
+   • fast_ma: 10
+   • slow_ma: 100
+   • adx_threshold: 30
+
+======================================================================
+COMPARAISON DES MÉTHODES
+======================================================================
+
+1️⃣  TA-Lib Manuel...
+   ✓ Rendement: 37.74%
+   ✓ Trades: 17
+   ✓ Sharpe: 0.455
+
+2️⃣  Backtrader...
+BUY  @ 2023-12-20 | Price: 469.28 | RSI: 18.6
+SELL @ 2024-01-03 | Price: 469.71
+BUY  @ 2024-01-31 | Price: 486.14 | RSI: 22.6
+SELL @ 2024-02-21 | Price: 495.29
+BUY  @ 2024-03-05 | Price: 507.70 | RSI: 24.9
+SELL @ 2024-03-18 | Price: 514.17
+BUY  @ 2024-03-26 | Price: 518.67 | RSI: 24.3
+BUY  @ 2024-04-02 | Price: 517.17 | RSI: 16.3
+SELL @ 2024-04-05 | Price: 519.61
+BUY  @ 2024-04-12 | Price: 509.70 | RSI: 24.5
+SELL @ 2024-05-01 | Price: 500.84
+BUY  @ 2024-05-01 | Price: 501.05 | RSI: 19.1
+SELL @ 2024-05-30 | Price: 523.95
+BUY  @ 2024-05-30 | Price: 524.04 | RSI: 21.9
+SELL @ 2024-09-03 | Price: 552.14
+BUY  @ 2024-09-04 | Price: 551.22 | RSI: 22.9
+SELL @ 2024-10-03 | Price: 567.01
+BUY  @ 2024-10-23 | Price: 578.20 | RSI: 22.8
+SELL @ 2024-10-24 | Price: 578.65
+BUY  @ 2024-10-31 | Price: 571.99 | RSI: 9.4
+SELL @ 2024-11-20 | Price: 590.48
+BUY  @ 2024-12-09 | Price: 604.46 | RSI: 25.0
+SELL @ 2024-12-18 | Price: 605.63
+BUY  @ 2024-12-18 | Price: 600.08 | RSI: 22.2
+SELL @ 2025-01-07 | Price: 591.11
+BUY  @ 2025-01-10 | Price: 579.86 | RSI: 23.8
+SELL @ 2025-02-03 | Price: 597.64
+BUY  @ 2025-02-21 | Price: 602.16 | RSI: 19.4
+SELL @ 2025-04-16 | Price: 526.00
+BUY  @ 2025-04-16 | Price: 520.66 | RSI: 19.0
+SELL @ 2025-06-20 | Price: 594.93
+BUY  @ 2025-06-20 | Price: 593.55 | RSI: 22.3
+SELL @ 2025-08-07 | Price: 630.27
+BUY  @ 2025-08-19 | Price: 640.35 | RSI: 19.2
+SELL @ 2025-10-10 | Price: 655.99
+BUY  @ 2025-10-10 | Price: 653.11 | RSI: 9.6
+BUY  @ 2025-10-22 | Price: 665.42 | RSI: 23.4
+
+📊 Résultat Backtrader:
+   Trades: 17
+   Final: $1314.74
+   Return: 27.36%
+   ✓ Rendement: 27.36%
+   ✓ Trades: 17
+   ✓ Sharpe: 1.596
+
+🔍 Diagnostic des signaux:
+   • Total signaux d'entrée: 191
+   • Total signaux de sortie: 20
+   • Signaux conflictuels (entry & exit même jour): 5
+
+======================================================================
+ANALYSE
+======================================================================
+
+📊 Écart rendement: 10.38%
+📊 Écart trades: 0
+📊 Écart Sharpe: 1.142
+
+❌ INCOHÉRENT
+   Écart rendement: 10.4% (max: 10%)
+   Écart trades: 0 (max: 3)
+
+✓ Graphiques: noname_bt_SPY.png
+Figure(1600x1000)
+
+✅ Terminé !
+
